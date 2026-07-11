@@ -1,0 +1,15 @@
+{
+  "fase": "fase-1",
+  "tareas": [
+    {
+      "id": "T1",
+      "titulo": "EJEMPLO: inicializar estructura del repositorio",
+      "descripcion": "Descripcion autocontenida: que crear, donde, con que criterios. Referencia a specs por ruta si aplica.",
+      "spec_relacionada": "../../04-especificaciones/spec-EJEMPLO.md",
+      "dependencias": [],
+      "verificacion": "Comando a ejecutar o comprobacion observable. OBLIGATORIO, nunca vacio. EJEMPLO: 'npm test -- --grep inicializacion' termina en verde.",
+      "estado": "pendiente",
+      "notas": ""
+    }
+  ]
+}

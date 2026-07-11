@@ -1,0 +1,23 @@
+{
+  "producto": "NOMBRE_DEL_PRODUCTO",
+  "generado": "YYYY-MM-DD",
+  "constitucion": "../03-constitucion/constitucion.md",
+  "especificaciones": "../04-especificaciones/",
+  "decisiones_tecnicas": "decisiones-tecnicas.md",
+  "fases": [
+    {
+      "id": "fase-1",
+      "nombre": "Esqueleto que camina",
+      "objetivo": "Version minima usable de punta a punta: EJEMPLO",
+      "dependencias": [],
+      "paralelizable_con": [],
+      "spec": "fase-1/spec.md",
+      "tasks": "fase-1/tasks.json",
+      "criterios_aceptacion": [
+        "EJEMPLO: el usuario puede completar el flujo X de principio a fin",
+        "EJEMPLO: la verificacion de punta a punta de tasks.json pasa"
+      ],
+      "estado": "pendiente"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "producto": "NOMBRE_DEL_PRODUCTO",
+  "slug": "slug-del-producto",
+  "creado": "YYYY-MM-DD",
+  "actualizado": "YYYY-MM-DD",
+  "fase_actual": "00-descubrimiento",
+  "fases": {
+    "00-descubrimiento": { "estado": "en_progreso", "artefactos": [] },
+    "01-prfaq": { "estado": "pendiente", "artefactos": [] },
+    "02-shaping": { "estado": "pendiente", "artefactos": [] },
+    "03-constitucion": { "estado": "pendiente", "artefactos": [] },
+    "04-especificaciones": { "estado": "pendiente", "artefactos": [] },
+    "05-plan-tecnico": { "estado": "pendiente", "artefactos": [] },
+    "06-entrega": { "estado": "pendiente", "artefactos": [] }
+  },
+  "decisiones": [
+    {
+      "fecha": "YYYY-MM-DD",
+      "decision": "EJEMPLO: la primera apuesta sera X",
+      "razon": "EJEMPLO: es el esqueleto que camina minimo"
+    }
+  ],
+  "pendientes": [
+    "EJEMPLO: pregunta abierta que no bloquea la fase actual"
+  ],
+  "notas_sesion": "Contexto breve de donde quedo la ultima sesion, para retomar rapido."
+}
